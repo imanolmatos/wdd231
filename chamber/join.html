@@ -63,6 +63,7 @@
                         autocomplete="organization" title="Your Business/Organization's Name">
                 </label>
                 <label>Membership Level <select name="membership" title="Your membership level">
+                        <option value="" selected disabled>Select an option:</option>
                         <option value="np">NP Membership</option>
                         <option value="bronze">Bronze Membership </option>
                         <option value="silver">Silver Membership </option>
@@ -113,7 +114,7 @@
             </div>
         </div>
         
-            <dialog id="modal-np">
+            <dialog class="modal-member" id="modal-np">
                 <div class="modal-header">
                     <h3>Non Profit Membership</h3>
                     <button class="close-modal-button" aria-label="Close Modal">❌</button>
@@ -127,7 +128,7 @@
                 </ul>
                 <h4>COST: Free (DOP 0 / year)</h4>
             </dialog>
-            <dialog id="modal-bronze">
+            <dialog class="modal-member" id="modal-bronze">
                 <div class="modal-header">
                     <h3>Bronze Membership</h3>
                     <button class="close-modal-button" aria-label="Close Modal">❌</button>
@@ -149,7 +150,7 @@
                 </ul>
                 <h4>COST: DOP 6,000 / year</h4>
             </dialog>
-            <dialog id="modal-silver">
+            <dialog class="modal-member" id="modal-silver">
                 <div class="modal-header">
                     <h3>Silver Membership</h3>
                     <button class="close-modal-button" aria-label="Close Modal">❌</button>
@@ -168,7 +169,7 @@
                 </ul>
                 <h4>COST: DOP 15,000 / year</h4>
             </dialog>
-            <dialog id="modal-gold">            
+            <dialog class="modal-member" id="modal-gold">            
                     <div class="modal-header">   
                     <h3>Gold Membership</h3>
                     <button class="close-modal-button" aria-label="Close Modal">❌</button>
