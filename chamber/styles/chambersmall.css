@@ -377,7 +377,8 @@ input[type="url"],
 input[type="date"],
 select,
 input[type="number"]
-input[type=textform] {
+input[type=textform],
+textarea {
     background-color: #eee;
     display: block;
     border: solid 1px #999;
@@ -406,12 +407,12 @@ input[type=textform] {
 }
 
  input:required {
-    border-right: solid 8px red;
+    border-left: solid 8px red;
 
 }
 
 input:required:valid {
-    border-bottom: solid 8px green;
+    border-left: solid 8px green;
 
 }
 
@@ -421,6 +422,6 @@ select:required {
 }
 
  select:required:valid {
-    border-bottom: solid 8px green;
+    border-right: solid 8px green;
 
 }
