@@ -393,9 +393,8 @@ textarea {
 
  input[type="submit"] {
     border: none;
-    background-color: var(--nav-background-color);
+    background-color: #144E75;
     color: var(--secondary-color);
-    color: #fff;
     border-radius: 6px;
     padding: .8rem;
     width: 100%;
@@ -459,9 +458,8 @@ select:required {
 
 #membership-container button{
     border: none;
-    background-color: var(--nav-background-color);
+    background-color: #144E75;
     color: var(--secondary-color);
-    color: #fff;
     border-radius: 6px;
     padding: 5px;
 
