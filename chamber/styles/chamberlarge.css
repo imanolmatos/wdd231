@@ -1,4 +1,4 @@
-@media screen and (min-width:800px) {
+@media screen and (min-width:1025px) {
 
 
     main h1 {
@@ -67,6 +67,26 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
 }
+
+
+
+/* DISCOVER */
+
+#discover {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+}
+
+
+#discover section {
+   display: grid;
+   grid-template-areas: 
+   "name photo"
+   "information photo"
+   "button button"
+   ;
+}
+
 }
 
 
