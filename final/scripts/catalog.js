@@ -2,9 +2,11 @@
 
 navigation();
 
+//Json 
 
 const url = "data/vinyls.json";
 const cards = document.querySelector("#catalog");
+//Async
 async function getVinylsData() {
    try{ const response = await fetch(url);
    
@@ -141,7 +143,7 @@ closeButton.addEventListener("click",()=> {
     modal.close()});
  
 
-
+// API
 listenSong.addEventListener("click",async ()=>{
     const urlApi = `https://itunes.apple.com/search?term=${encodeURIComponent(vinyl.searchQuery)}&entity=song&limit=1`;
     try {
