@@ -24,6 +24,7 @@
 body {
     width: 100%;
     height: 100%;
+    font-family: var(--paragraph-font);
 }
 
 h1,
@@ -187,14 +188,23 @@ footer span {
     display: flex;
     flex-direction: row;
     justify-content: center;
+    gap: 15px;
+    align-items: center;
 
 }
 
+#footerlink img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
 .footerLink{
-    text-decoration: none;
+    text-decoration: underline;
     list-style: none;
     justify-content: center;
     color: var(--accent2-color)
+
 }
 
 .logo {
@@ -465,7 +475,6 @@ select:required {
 /* MODAL */
 
 .modal-vinyl {
-    list-style: none;
     gap: 10px;
     margin: auto;
     padding: 20px;
@@ -473,6 +482,13 @@ select:required {
      border: 2px solid var(--accent2-color);
     border-radius: 10px;
   
+}
+.modal-vinyl ul {
+    display: flex;
+    list-style: none;
+   padding: 0;
+   flex-direction: column;
+   gap: 8px;
 }
 
 .modal-vinyl .play-music {
@@ -490,6 +506,9 @@ select:required {
     display: flex;
     gap: 2px;
     justify-content: space-between;
+    border-bottom: 1px solid var(--accent2-color);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
     
 }
 
@@ -532,6 +551,8 @@ select:required {
 
 #subscribe-title {
     text-align: center;
+    font-size: 2rem;
+    margin-top: 1rem;
 }
 
 

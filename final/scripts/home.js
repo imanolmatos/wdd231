@@ -62,7 +62,7 @@ const message = document.querySelector("#localMessage");
 const msToDay = 86400000;
 const now = Date.now();
 
-const lastVisit = localStorage.getItem("lastVisit"); 
+const lastVisit = localStorage.getItem("azuaVinylsLastVisit"); 
 
 if (lastVisit === null) {
     message.textContent = "Welcome! Let us know if you have any questions or need help finding a specific record."; 
@@ -85,5 +85,5 @@ else {
 
     }
 }
-localStorage.setItem("lastVisit", now);
+localStorage.setItem("azuaVinylsLastVisit", now);
 
