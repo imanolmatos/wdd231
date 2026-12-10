@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Catalog page, Azua Vinyls</title>
+    <meta name="description"
+        content="Browse the official Azua Vinyls catalog. Discover classic and modern vinyl records, filter by genre, check album details, and find your next LP in Azua.">
+    <meta name="author" content="Imanol Arturo Matos Ramirez">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="styles/normalize.css">
+    <link rel="stylesheet" type="text/css" href="styles/small.css">
+       <link rel="stylesheet" type="text/css" href="styles/mid.css">
+    <link rel="stylesheet" type="text/css" href="styles/large.css">
+    <script src="scripts/catalog.js" type="module"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <meta property="og:title" content= "Azua's Vinyls Catalog page">
+    <meta property="og:description"
+        content="Browse the official Azua Vinyls catalog. Discover classic and modern vinyl records, filter by genre, check album details, and find your next LP in Azua.">
+    <meta property="og:image" content="https://imanolmatos.github.io/wdd231/final/images/location.webp">
+    <meta property="og:url" content="https://imanolmatos.github.io/wdd231/final/catalog.html">
+</head>
+
+<body>
+    <header id="headerdivision">
+        <div id="logodivision">
+            <img src="images/logo.svg" class="logo" alt="Azua Vinyls's logo">
+            <span id="name"> Azua's Vinyls</span>
+        </div>
+        <button id="menu" aria-label="Open the Navigation Menu"> </button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="./index.html" title="Home" class="nav-link"> Home </a></li>
+                <li><a href="catalog.html" title="Catalog" class="nav-link active">Catalog</a></li>
+                <li><a href="about.html" class="nav-link" title="About Us"> About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Catalog</h1>
+        <div id="filter">
+            <button type="button" class="filterbutton buttonActivated" id="grid">Grid</button>
+            <button type="button" class="filterbutton" id="list">List</button>
+        </div>
+        <section id="catalog"></section>
+        <dialog class="modal-vinyl" id="vinyl-modal"></dialog>
+    </main>
+   <footer>
+        <div>
+            <p><strong>Azua Vinyls</strong></p>
+            <p> Duarte Street #46</p>
+            <p>Azua de Compostela, Dominican Republic 71000</p>
+            <p> info@azuavinyls.org</p>
+            <p>(809) 521-4600</p>
+        </div>
+        <div>
+            <nav>
+                <ul id="footerlink">
+                    <li><a href="https://www.facebook.com/azuavinyls" title="Facebook" target="_blank">
+                            <img src="images/facebook.svg" alt="Azua Vinyls's facebook" class="logo"></a></li>
+                    <li><a href="# youtube video" title="Youtube" target="_blank"><img
+                                src="images/youtube.svg" alt="Azua Vinyls's Youtube" class="logo"> </a></li>
+                    <li><a href="https://www.instagram.com/azuavinyls/" title="Instagram" target="_blank"> <img
+                                src="images/instagram.svg" alt="Azua's Vinyls instagram" class="logo"> </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div>
+            <p>Your Sound, On Vinyl</p>
+            <p>Imanol Matos</p>
+            <p>&copy; <span id="currentyear"></span> Azua Vinyls.</p>
+            <p> Last Modification: <span id="last"> </span></p>
+            <p>Video Presentation: <a class="footerLink" href="https://youtube.com" title="video presentation" target="_blank"> Watch video</a>
+            </p>
+            <p>Atributions: <a class="footerLink" href="attributions.html" title="Atributions' page" target="_blank"> Atributions' page</a>
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

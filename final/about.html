@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> About Us page, Azua Vinyls</title>
+    <meta name="description"
+        content="Learn about Azua Vinyls, our passion for analog music, and how we connect collectors with classic and modern vinyl records in the Dominican Republic.">
+    <meta name="author" content="Imanol Arturo Matos Ramirez">
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="stylesheet" type="text/css" href="styles/normalize.css">
+    <link rel="stylesheet" type="text/css" href="styles/small.css">
+    <link rel="stylesheet" type="text/css" href="styles/mid.css">
+    <link rel="stylesheet" type="text/css" href="styles/large.css">
+    <script src="scripts/about.js" type="module"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <meta property="og:title" content="Azua's Vinyls About Us page">
+    <meta property="og:description"
+        content="Learn about Azua Vinyls, our passion for analog music, and how we connect collectors with classic and modern vinyl records in the Dominican Republic.">
+     <meta property="og:image" content="https://imanolmatos.github.io/wdd231/final/images/location.webp">
+     <meta property="og:url" content="https://imanolmatos.github.io/wdd231/final/about.html">
+</head>
+
+<body>
+    <header id="headerdivision">
+        <div id="logodivision">
+            <img src="images/logo.svg" class="logo" alt="Azua Vinyls's logo">
+            <span id="name"> Azua's Vinyls</span>
+        </div>
+        <button id="menu" aria-label="Open the Navigation Menu"> </button>
+        <nav>
+            <ul class="navigation">
+                <li><a href="./index.html" title="Home" class="nav-link"> Home </a></li>
+                <li><a href="catalog.html" title="Catalog" class="nav-link">Catalog</a></li>
+                <li><a href="about.html" class="nav-link active" title="About Us"> About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about-container">
+           
+             <h1>About Us</h1>
+             <img src="images/location.webp" id="location" alt="A photo of Azua Vinyls Store">
+            <p>Azua Vinyls was born in Azua, Dominican Republic, out of a simple conviction: music feels different when
+                you can hold it in your hands. What started as a personal collection of classic records passed down at
+                home and hunted down over the years quickly turned into a meeting point for friends, curious listeners,
+                and fellow collectors who missed the warmth of analog sound.
+
+                In an era of endless digital playlists and fleeting streams, we wanted to bring back the ritual of
+                listening—sliding a record out of its sleeve, dropping the needle, reading the liner notes, and
+                experiencing an album from start to finish the way the artist intended.</p>
+
+        </section>
+        
+        <h1 id="subscribe-title"> Subscribe to our Newsletter!</h1>
+      
+        <div id="form-container">
+            <form method="GET" action="thankyou.html" class="designForm">
+                <label>First Name <input type="text" name="first" required autocomplete="given-name"
+                        title="Your First Name">
+                </label>
+                <label>Last Name <input type="text" name="last" required autocomplete="family-name"
+                        title="Your Last Name">
+                </label>
+    
+                <label>Email Address <input type="email" name="email" required autocomplete="email" title="Your Email"
+                        placeholder="youremail@email.com">
+                </label>
+                <label>Mobile Phone Number <input type="tel" name="phone" required autocomplete="tel"
+                        title="Your Mobile Phone Number">
+                </label>
+                <label>Select your collector profile <select name="profile" title="Your Collector Profile">
+                        <option value="" selected disabled>Select a profile:</option>
+                        <option value="Casual Listener">Casual Home Listener</option>
+                        <option value="Rare Collector">Rare & First-Pressing Hunter</option>
+                        <option value="DJ / Mixing">DJ / Mixing & Turntablism</option>
+                        <option value="Gift Buyer">Gift Buyer for Music Lovers</option>
+                        <option value="First Setup">Building My First Setup</option>
+                    </select>
+                </label>
+                <label>Tell us more about you <textarea maxlength="100" name="description"
+                        title="Tell us more"></textarea><small>Max 100 characters</small></label>
+                <input type="hidden" name="timestamp" id="timestamp">
+                <input type="submit" value="Subscribe">
+            </form>
+        </div>
+    </main>
+ <footer>
+        <div>
+            <p><strong>Azua Vinyls</strong></p>
+            <p> Duarte Street #46</p>
+            <p>Azua de Compostela, Dominican Republic 71000</p>
+            <p> info@azuavinyls.org</p>
+            <p>(809) 521-4600</p>
+        </div>
+        <div>
+            <nav>
+                <ul id="footerlink">
+                    <li><a href="https://www.facebook.com/azuavinyls" title="Facebook" target="_blank">
+                            <img src="images/facebook.svg" alt="Azua Vinyls's facebook" class="logo"></a></li>
+                    <li><a href="# youtube video" title="Youtube" target="_blank"><img
+                                src="images/youtube.svg" alt="Azua Vinyls's Youtube" class="logo"> </a></li>
+                    <li><a href="https://www.instagram.com/azuavinyls/" title="Instagram" target="_blank"> <img
+                                src="images/instagram.svg" alt="Azua's Vinyls instagram" class="logo"> </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div>
+            <p>Your Sound, On Vinyl</p>
+            <p>Imanol Matos</p>
+            <p>&copy; <span id="currentyear"></span> Azua Vinyls.</p>
+            <p> Last Modification: <span id="last"> </span></p>
+            <p>Video Presentation: <a class="footerLink" href="https://youtube.com" title="video presentation" target="_blank"> Watch video</a>
+            </p>
+            <p>Atributions: <a class="footerLink" href="attributions.html" title="Atributions' page" target="_blank"> Atributions' page</a>
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

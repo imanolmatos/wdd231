@@ -1,0 +1,68 @@
+@media screen and (min-width:1025px) {
+
+
+    main h1 {
+        grid-column: 1/2;
+        text-align: left;
+    }
+
+    #headerdivision {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-right: 40px;
+
+
+    }
+
+    .navigation {
+        display: flex;
+        flex-direction: row;
+
+
+    }
+
+
+    #menu {
+        display: none;
+    }
+
+
+    #catalog.filterList section div {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+
+
+
+    .navigation a {
+        display: block;
+        flex: 1 1 100%;
+    }
+
+    footer {
+        align-content: center;
+        padding: 20px;
+        background-color: var(--primary-color);
+        border: 2px solid rgba(0, 0, 0, 1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: left;
+    
+        gap: 40px;
+    }
+
+
+/* 
+About Us */
+#about-container {
+    display: grid;
+    padding: 5px;
+    grid-template-columns: auto 1fr;
+}
+
+}
+
+
+
